@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro - Plano Família</title>
+    <link rel="stylesheet" href="fam.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="https://i.ibb.co/XkWNZGsZ/204b8db0-57bf-4695-9d7b-4062b577fbfa.png" alt="logo" />
+        </div>
+        <h2>Plano Família - Cadastro</h2>
+        <form>
+            <label>Titular</label>
+            <input type="text" placeholder="Nome completo do titular" required />
+            <input type="email" placeholder="Email do titular" required />
+            <input type="text" placeholder="CPF do titular" required />
+
+            <label>Número de dependentes</label>
+            <select required>
+                <option value="">Selecione</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5+</option>
+            </select>
+
+            <label>Telefone de contato</label>
+            <input type="text" placeholder="(DDD) 00000-0000" required />
+
+            <button type="submit">Cadastrar Plano</button>
+        </form>
+    </div>
+
+    <h2 class="des">Aqui o cliente ira colocar seus dados para poder cadastrar o plano familia</h2>
+</body>
+
+</html>

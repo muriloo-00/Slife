@@ -1,0 +1,86 @@
+.titi {
+    background-color: rgb(255, 255, 255);
+    width: 1367px;
+    height: 160px;
+    box-shadow: 1px 0 30px rgb(0, 0, 0);
+    margin-left: -9px;
+    margin-top: -7px;
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 110, 110);
+}
+
+.bbs {
+    display: flex;
+    align-items: flex-start;
+
+}
+
+.b1 {
+    width: 150px;
+    height: 50px;
+    font-size: 15px;
+    margin-top: -78px;
+    background-color: white;
+    border-color: rgb(0, 0, 0);
+    border-width: 1px;
+}
+
+.b2 {
+    width: 150px;
+    height: 50px;
+    font-size: 15px;
+    margin-top: -78px;
+    background-color: white;
+    border-color: rgb(0, 0, 0);
+    border-width: 1px;
+}
+
+.b3 {
+    width: 150px;
+    height: 50px;
+    font-size: 15px;
+    margin-top: -78px;
+    background-color: white;
+    border-color: rgb(0, 0, 0);
+    border-width: 1px;
+}
+
+button:hover {
+    transform: scale(1.09);
+}
+
+.logo {
+    margin-top: -210px;
+}
+
+.tt {
+    font-size: 30px;
+    margin-left: 740px;
+    margin-top: -440px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 110, 110);
+
+}
+
+.tt2 {
+    margin-left: 730px;
+    margin-right: 200px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 110, 110);
+}
+
+.t2 {
+    font-size: 40px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 110, 110);
+    margin-top: 140px;
+}
+
+.des {
+    background-color: black;
+    color: white;
+    margin-left: 500px;
+    margin-right: 500px;
+    font-size: 25px;
+}
